@@ -1,0 +1,155 @@
+{
+ "firma": "Hocke Garten- und Landschaftsbau",
+ "firma_genitiv": "von Hocke Garten- und Landschaftsbau",
+ "stelle": "Vorarbeiter Pflege / Vegetationstechnik (m/w/d)",
+ "ort": "Klingelbach",
+ "plz": "56368",
+ "branche": "galabau",
+ "stelle_id": 1572,
+ "farbe_primary": "#4F7F1F",
+ "farbe_secondary": "#F07808",
+ "region_badge": "Klingelbach & Umgebung",
+ "benefit_top": "Jahresprämie & Jobrad",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Jahresprämie",
+  "Betriebliche Altersvorsorge & vermögenswirksame Leistungen",
+  "Flexible Arbeitszeiten",
+  "Jobrad-Leasing",
+  "Kostenlose Mahlzeiten bzw. Verpflegungspauschale",
+  "Kostenübernahme für Anhängerführerschein & berufliche Zertifizierungen",
+  "Interne Karrierechancen & Hilfe bei der Wohnungssuche",
+  "Freundliches Arbeitsklima, Getränke-Flatrate, Betriebsausflüge, Mitarbeiter-Events & Firmenfeiern"
+ ],
+ "aufgaben": [
+  "Du führst und leitest dein Pflege-Team selbstständig an und organisierst die täglichen Arbeitsabläufe auf den Baustellen",
+  "Du führst Vegetations- und Pflegearbeiten durch und kontrollierst sie: Gehölz-, Hecken- und Baumschnitt, Rasen-, Wiesen- und Beetpflege",
+  "Pflanzungen sowie Ersatz- und Nachpflanzungen in privaten, gewerblichen und öffentlichen Grünanlagen",
+  "Du berätst und betreust unsere Kunden vor Ort und entwickelst bestehende Aufträge aktiv weiter",
+  "Bedienung und Pflege moderner Maschinen und Geräte, Dokumentation von Leistungen und Arbeitszeiten, Qualität, Sauberkeit und Arbeitssicherheit"
+ ],
+ "anforderung": "Du hast eine abgeschlossene Ausbildung als Landschaftsgärtner (m/w/d) oder eine vergleichbare Qualifikation – alternativ bist du Quereinsteiger mit fundierten Kenntnissen in der grünen Branche. Du bringst fundierte Pflanzen- und Fachkenntnisse mit, Erfahrung in der Mitarbeiterführung ist von Vorteil. Du arbeitest selbstständig und strukturiert, trittst freundlich und kundenorientiert auf, hast etwas verkäuferisches Geschick und den Führerschein Klasse B (idealerweise BE oder C1E).",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landschaftsgärtner",
+   "icon": "🌳",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung als Vorarbeiter",
+     "icon": "🦺"
+    },
+    {
+     "label": "Facharbeiter / ausgelernt",
+     "icon": "🌿"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Vergleichbare Qualifikation",
+   "icon": "🌿",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung als Vorarbeiter",
+     "icon": "🦺"
+    },
+    {
+     "label": "Facharbeiter / ausgelernt",
+     "icon": "🌿"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg grüne Branche",
+   "icon": "🌱",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Erfahrung",
+     "icon": "📈"
+    },
+    {
+     "label": "Unter 2 Jahre Erfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, B und BE / C1E",
+   "icon": "🚚"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1989",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "30",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Hocke Garten- und Landschaftsbau aus Klingelbach pflegt und gestaltet private, gewerbliche und öffentliche Grünanlagen. Das Team arbeitet mit modernen Maschinen und Geräten."
+ },
+ "kunde_tab": "141 Hocke GaLaBau",
+ "quelle": "https://hocke-galabau.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-garten-treppe-rasen.jpg",
+ "bilder": [
+  "img/f02-team-pflege-boeschung.jpg",
+  "img/f03-mitarbeiter-heckenschnitt.jpg",
+  "img/f04-mitarbeiter-rasenpflege.jpg",
+  "img/f05-mitarbeiter-schubkarre.jpg",
+  "img/f06-staudenbeet-hortensien.jpg",
+  "img/f07-garten-staudenbeet.jpg",
+  "img/f08-schwimmteich-trittsteine.jpg",
+  "img/f10-trockenmauer.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Klingelbach (56368)"
+ },
+ "meta_geo": [
+  "Hohlstück 10, 56368 Klingelbach"
+ ]
+}
