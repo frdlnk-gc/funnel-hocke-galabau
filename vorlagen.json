@@ -8,5 +8,57 @@
   7.9704125
  ],
  "logo": "logo-hd.png",
- "stelle": "Vorarbeiter Pflege / Vegetationstechnik (m/w/d)"
+ "stelle": "Vorarbeiter Pflege / Vegetationstechnik (m/w/d)",
+ "z_T": 360,
+ "zwei": {
+  "h": "Grünanlagen in Top-Zustand.",
+  "a": [
+   "Pflegen",
+   "img/foto-hd-team-pflege-boeschung.jpg",
+   "50% 60%"
+  ],
+  "b": [
+   "Ergebnis sehen",
+   "img/foto-hd-garten-staudenbeet.jpg",
+   "50% 50%"
+  ]
+ },
+ "s_photo": [
+  "img/foto-hd-mitarbeiter-schubkarre.jpg",
+  "50% 25%"
+ ],
+ "sticker": [
+  [
+   "Jahresprämie",
+   50,
+   915,
+   -5,
+   "linear-gradient(135deg,#FFFFFF,#E9EEF2)",
+   "#1B1B1B"
+  ],
+  [
+   "Jobrad-Leasing",
+   440,
+   1035,
+   3,
+   "linear-gradient(135deg,#FFE0B8,#F5A04A)",
+   "#3A1F00"
+  ],
+  [
+   "Flexible Arbeitszeiten",
+   470,
+   900,
+   4,
+   "linear-gradient(135deg,#E6F5D0,#A8D86E)",
+   "#1B3300"
+  ],
+  [
+   "Unbefristet",
+   50,
+   1040,
+   -2,
+   "linear-gradient(135deg,#FFFFFF,#E9EEF2)",
+   "#1B1B1B"
+  ]
+ ]
 }
