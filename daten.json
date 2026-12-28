@@ -19,7 +19,7 @@
   "Kostenlose Mahlzeiten bzw. Verpflegungspauschale",
   "Kostenübernahme für Anhängerführerschein & berufliche Zertifizierungen",
   "Interne Karrierechancen & Hilfe bei der Wohnungssuche",
-  "Freundliches Arbeitsklima, Getränke-Flatrate, Betriebsausflüge, Mitarbeiter-Events & Firmenfeiern"
+  "Freundliches Arbeitsklima, Getränke-Flatrate, Betriebsausflüge, Team-Events & Firmenfeiern"
  ],
  "aufgaben": [
   "Du führst und leitest dein Pflege-Team selbstständig an und organisierst die täglichen Arbeitsabläufe auf den Baustellen",
@@ -28,7 +28,7 @@
   "Du berätst und betreust unsere Kunden vor Ort und entwickelst bestehende Aufträge aktiv weiter",
   "Bedienung und Pflege moderner Maschinen und Geräte, Dokumentation von Leistungen und Arbeitszeiten, Qualität, Sauberkeit und Arbeitssicherheit"
  ],
- "anforderung": "Du hast eine abgeschlossene Ausbildung als Landschaftsgärtner (m/w/d) oder eine vergleichbare Qualifikation – alternativ bist du Quereinsteiger mit fundierten Kenntnissen in der grünen Branche. Du bringst fundierte Pflanzen- und Fachkenntnisse mit, Erfahrung in der Mitarbeiterführung ist von Vorteil. Du arbeitest selbstständig und strukturiert, trittst freundlich und kundenorientiert auf, hast etwas verkäuferisches Geschick und den Führerschein Klasse B (idealerweise BE oder C1E).",
+ "anforderung": "Du hast eine abgeschlossene Ausbildung als Landschaftsgärtner (m/w/d) oder eine vergleichbare Qualifikation – alternativ bist du Quereinsteiger (m/w/d) mit fundierten Kenntnissen in der grünen Branche. Du bringst fundierte Pflanzen- und Fachkenntnisse mit, Erfahrung in der Mitarbeiterführung ist von Vorteil. Du arbeitest selbstständig und strukturiert, trittst freundlich und kundenorientiert auf, hast etwas verkäuferisches Geschick und den Führerschein Klasse B (idealerweise BE oder C1E).",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
  "fachrichtungen": [
   {
@@ -37,17 +37,20 @@
    "qualifikationen": [
     {
      "label": "Erfahrung als Vorarbeiter",
-     "icon": "🦺"
+     "icon": "🦺",
+     "anzeige": "Erfahrung als Vorarbeiter (m/w/d)"
     },
     {
      "label": "Facharbeiter / ausgelernt",
-     "icon": "🌿"
+     "icon": "🌿",
+     "anzeige": "Facharbeiter (m/w/d) / ausgelernt"
     },
     {
      "label": "Gerade ausgelernt",
      "icon": "🌱"
     }
-   ]
+   ],
+   "anzeige": "Landschaftsgärtner (m/w/d)"
   },
   {
    "label": "Vergleichbare Qualifikation",
@@ -55,11 +58,13 @@
    "qualifikationen": [
     {
      "label": "Erfahrung als Vorarbeiter",
-     "icon": "🦺"
+     "icon": "🦺",
+     "anzeige": "Erfahrung als Vorarbeiter (m/w/d)"
     },
     {
      "label": "Facharbeiter / ausgelernt",
-     "icon": "🌿"
+     "icon": "🌿",
+     "anzeige": "Facharbeiter (m/w/d) / ausgelernt"
     },
     {
      "label": "Gerade ausgelernt",
